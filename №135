@@ -1,0 +1,23 @@
+a = input().strip()
+b = input().strip()
+
+inputs = [a, b]
+
+for user_input in inputs:
+    if not user_input.isdigit():
+        print("You did not enter a number. Program has completed work.")
+        print("We could not determine your operating system.")
+        break
+
+    num = int(user_input)
+
+    if num == 1:
+        print("Windows")
+    elif num == 2:
+        print("Linux")
+    elif num == 3:
+        print("MacOS")
+    else:
+        print("You did not enter a number. Program has completed work.")
+        print("We could not determine your operating system.")
+        break
